@@ -66,6 +66,8 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       bao.classList.remove('loi');
+      var cu = form.querySelector('.wpcf7-response-output');
+      if (cu) cu.remove();
       var ten = form.ten.value.trim();
       var sdt = chuanSdt(form.sdt.value);
       if (form.website.value) return; // máy spam
@@ -84,7 +86,14 @@
       bao.textContent = 'Đang gửi...';
       fetch(URL_FORM, { method: 'POST', mode: 'no-cors', body: duLieu })
         .then(function () {
-          bao.textContent = 'Cảm ơn anh/chị! Chuyên viên sẽ gọi lại sớm.';
+          // Khung báo mang lớp .wpcf7-response-output và câu cũ của form WordPress:
+          // trình kích hoạt chuyển đổi Ads trong GTM-P76QPGHV bắt đúng khung và câu này, đừng đổi.
+          bao.textContent = '';
+          var xacNhan = document.createElement('p');
+          xacNhan.className = 'form-dk__bao wpcf7-response-output';
+          xacNhan.setAttribute('role', 'status');
+          xacNhan.textContent = 'Happy Home đã nhận được yêu cầu của quý khách! Chuyên viên sẽ gọi lại sớm.';
+          bao.parentNode.insertBefore(xacNhan, bao.nextSibling);
           form.reset();
           suKien('dang_ky_thanh_cong', { vi_tri_form: form.getAttribute('data-vi-tri') });
           if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_location: form.getAttribute('data-vi-tri') });
