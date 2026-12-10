@@ -3,7 +3,7 @@
   'use strict';
 
   // Địa chỉ Apps Script nhận form (Google Sheet + email). Đổi tại đây khi tạo lại script.
-  var URL_FORM = '';
+  var URL_FORM = 'https://script.google.com/macros/s/AKfycbxvegcDa_-1NSuWKD9AxigWFQJ1fzHwO5_bm0D3bt9LHBEKa379LfYAol3WmRq1zR_f/exec';
 
   // Menu điện thoại
   var nut = document.querySelector('.nut-menu');
