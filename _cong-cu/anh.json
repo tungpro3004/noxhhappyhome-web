@@ -1,0 +1,426 @@
+{
+ "10-15p.png": {
+  "246": [
+   "anh/10-15p.webp",
+   246,
+   63,
+   2478
+  ]
+ },
+ "15-20p.png": {
+  "251": [
+   "anh/15-20p.webp",
+   251,
+   63,
+   2700
+  ]
+ },
+ "2PN-min-1.webp": {
+  "1440": [
+   "anh/can-ho-2pn-plus-happy-home.webp",
+   1440,
+   1460,
+   156034
+  ],
+  "800": [
+   "anh/can-ho-2pn-plus-happy-home-800.webp",
+   800,
+   811,
+   74264
+  ]
+ },
+ "2PN-min.webp": {
+  "1440": [
+   "anh/can-ho-2pn-happy-home.webp",
+   1440,
+   1460,
+   141204
+  ],
+  "800": [
+   "anh/can-ho-2pn-happy-home-800.webp",
+   800,
+   811,
+   69080
+  ]
+ },
+ "2PN.png": {
+  "263": [
+   "anh/tieu-de-can-ho-2pn.webp",
+   263,
+   60,
+   2358
+  ]
+ },
+ "2PN.webp": {
+  "263": [
+   "anh/tieu-de-can-ho-2pn-plus.webp",
+   263,
+   60,
+   2386
+  ]
+ },
+ "5-10p.png": {
+  "232": [
+   "anh/5-10p.webp",
+   232,
+   63,
+   2482
+  ]
+ },
+ "BG-scaled.jpg": {
+  "1600": [
+   "anh/nen-giay.webp",
+   1600,
+   779,
+   6412
+  ],
+  "800": [
+   "anh/nen-giay-800.webp",
+   800,
+   389,
+   1284
+  ]
+ },
+ "CAN-HO-1PN-HAPPY-HOME-min.webp": {
+  "1440": [
+   "anh/can-ho-1pn-happy-home.webp",
+   1440,
+   1460,
+   205014
+  ],
+  "800": [
+   "anh/can-ho-1pn-happy-home-800.webp",
+   800,
+   811,
+   84208
+  ]
+ },
+ "CHU-DAU-TU.png": {
+  "400": [
+   "anh/chu-dau-tu.webp",
+   400,
+   348,
+   8516
+  ]
+ },
+ "CTA-BG-01.jpg": {
+  "1600": [
+   "anh/nen-dang-ky.webp",
+   1600,
+   272,
+   2484
+  ],
+  "800": [
+   "anh/nen-dang-ky-800.webp",
+   800,
+   136,
+   1024
+  ]
+ },
+ "Icon-TT-linh-hoat-88x75-1.png": {
+  "88": [
+   "anh/icon-tt-linh-hoat.webp",
+   88,
+   75,
+   2008
+  ]
+ },
+ "Icon-modern-building-88x75-1.png": {
+  "88": [
+   "anh/icon-modern-building.webp",
+   88,
+   75,
+   1976
+  ]
+ },
+ "Icon-so-hong-an-tam-88x75-1.png": {
+  "88": [
+   "anh/icon-so-hong-an-tam.webp",
+   88,
+   75,
+   1212
+  ]
+ },
+ "LOGO-HAPPY-HOME.png": {
+  "300": [
+   "anh/logo-happy-home.webp",
+   300,
+   70,
+   3654
+  ]
+ },
+ "PHAN-PHOI-DOC-QUYEN.png": {
+  "460": [
+   "anh/phan-phoi-doc-quyen.webp",
+   460,
+   348,
+   24076
+  ]
+ },
+ "banner-an-cu-ly-tuong-min.png": {
+  "1035": [
+   "anh/banner-an-cu-ly-tuong.webp",
+   1035,
+   636,
+   155790
+  ],
+  "800": [
+   "anh/banner-an-cu-ly-tuong-800.webp",
+   800,
+   492,
+   124046
+  ]
+ },
+ "banner-happy-home-min.jpg": {
+  "1600": [
+   "anh/banner-happy-home.webp",
+   1600,
+   947,
+   145874
+  ],
+  "800": [
+   "anh/banner-happy-home-800.webp",
+   800,
+   473,
+   55856
+  ]
+ },
+ "banner-khoi-dau-hanh-phuc-happy-home-min.jpg": {
+  "1600": [
+   "anh/banner-khoi-dau-hanh-phuc-happy-home.webp",
+   1600,
+   605,
+   103234
+  ],
+  "800": [
+   "anh/banner-khoi-dau-hanh-phuc-happy-home-800.webp",
+   800,
+   302,
+   37256
+  ]
+ },
+ "banner-khoi-dau-hanh-phuc-happy-home-mobile-min.jpg": {
+  "1600": [
+   "anh/banner-khoi-dau-hanh-phuc-happy-home-mobile.webp",
+   1600,
+   1834,
+   264578
+  ],
+  "800": [
+   "anh/banner-khoi-dau-hanh-phuc-happy-home-mobile-800.webp",
+   800,
+   917,
+   97390
+  ]
+ },
+ "can-ho-1PN-title.png": {
+  "258": [
+   "anh/tieu-de-can-ho-1pn.webp",
+   258,
+   60,
+   2284
+  ]
+ },
+ "cong-chinh-min.jpg": {
+  "800": [
+   "anh/cong-chinh.webp",
+   800,
+   752,
+   92112
+  ]
+ },
+ "csbh.webp": {
+  "800": [
+   "anh/csbh.webp",
+   800,
+   228,
+   22788
+  ]
+ },
+ "he-tien-ich.png": {
+  "400": [
+   "anh/he-tien-ich.webp",
+   400,
+   114,
+   4164
+  ]
+ },
+ "ho-boi-min.jpg": {
+  "466": [
+   "anh/ho-boi.webp",
+   466,
+   262,
+   29290
+  ]
+ },
+ "khu-sinh-hoat-cong-dong-min.jpg": {
+  "468": [
+   "anh/khu-sinh-hoat-cong-dong.webp",
+   468,
+   238,
+   30184
+  ]
+ },
+ "khuon-vien-cay-xanh-min.jpg": {
+  "466": [
+   "anh/khuon-vien-cay-xanh.webp",
+   466,
+   250,
+   24700
+  ]
+ },
+ "mat-bang-happy-home-title.png": {
+  "400": [
+   "anh/mat-bang-happy-home-title.webp",
+   400,
+   114,
+   6046
+  ]
+ },
+ "mat-bang-tang-18-min.jpg": {
+  "1440": [
+   "anh/mat-bang-tang-18.webp",
+   1440,
+   810,
+   78520
+  ],
+  "800": [
+   "anh/mat-bang-tang-18-800.webp",
+   800,
+   450,
+   38192
+  ]
+ },
+ "mat-bang-tang-2-min.jpg": {
+  "1440": [
+   "anh/mat-bang-tang-2.webp",
+   1440,
+   810,
+   82886
+  ],
+  "800": [
+   "anh/mat-bang-tang-2-800.webp",
+   800,
+   450,
+   39486
+  ]
+ },
+ "mat-bang-tang-3-min.jpg": {
+  "1440": [
+   "anh/mat-bang-tang-3.webp",
+   1440,
+   810,
+   92524
+  ],
+  "800": [
+   "anh/mat-bang-tang-3-800.webp",
+   800,
+   450,
+   43938
+  ]
+ },
+ "mat-bang-tang-dien-hinh-min.jpg": {
+  "1440": [
+   "anh/mat-bang-tang-dien-hinh.webp",
+   1440,
+   810,
+   91224
+  ],
+  "800": [
+   "anh/mat-bang-tang-dien-hinh-800.webp",
+   800,
+   450,
+   42628
+  ]
+ },
+ "mat-bang-tang-tret-min.jpg": {
+  "1600": [
+   "anh/mat-bang-tang-tret.webp",
+   1600,
+   900,
+   88254
+  ],
+  "800": [
+   "anh/mat-bang-tang-tret-800.webp",
+   800,
+   450,
+   34206
+  ]
+ },
+ "sky-coffee-min.jpg": {
+  "650": [
+   "anh/sky-coffee.webp",
+   650,
+   364,
+   51220
+  ]
+ },
+ "thiet-ke-title.webp": {
+  "631": [
+   "anh/thiet-ke-title.webp",
+   631,
+   224,
+   7736
+  ]
+ },
+ "tien-ich-happy-home-min.jpg": {
+  "1600": [
+   "anh/tien-ich-happy-home.webp",
+   1600,
+   932,
+   197158
+  ],
+  "800": [
+   "anh/tien-ich-happy-home-800.webp",
+   800,
+   466,
+   82212
+  ]
+ },
+ "title-an-cu-ly-tuong.png": {
+  "400": [
+   "anh/title-an-cu-ly-tuong.webp",
+   400,
+   184,
+   9480
+  ]
+ },
+ "tong-quan-du-an.webp": {
+  "800": [
+   "anh/tong-quan-du-an.webp",
+   800,
+   199,
+   13800
+  ]
+ },
+ "trung-tam-ket-noi.png": {
+  "400": [
+   "anh/trung-tam-ket-noi.webp",
+   400,
+   114,
+   4208
+  ]
+ },
+ "vi-tri-happy-home-di-an-min.jpg": {
+  "1200": [
+   "anh/vi-tri-happy-home-di-an.webp",
+   1200,
+   1095,
+   110756
+  ],
+  "800": [
+   "anh/vi-tri-happy-home-di-an-800.webp",
+   800,
+   730,
+   70602
+  ]
+ },
+ "vuon-thien-min.jpg": {
+  "650": [
+   "anh/vuon-thien.webp",
+   650,
+   387,
+   60432
+  ]
+ }
+}
